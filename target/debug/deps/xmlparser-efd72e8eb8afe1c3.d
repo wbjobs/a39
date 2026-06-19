@@ -1,0 +1,11 @@
+E:\trae3\a39\target\debug\deps\xmlparser-efd72e8eb8afe1c3.d: C:\Users\61910\.cargo\registry\src\mirrors.ustc.edu.cn-38d0e5eb5da2abae\xmlparser-0.13.6\src\lib.rs C:\Users\61910\.cargo\registry\src\mirrors.ustc.edu.cn-38d0e5eb5da2abae\xmlparser-0.13.6\src\error.rs C:\Users\61910\.cargo\registry\src\mirrors.ustc.edu.cn-38d0e5eb5da2abae\xmlparser-0.13.6\src\stream.rs C:\Users\61910\.cargo\registry\src\mirrors.ustc.edu.cn-38d0e5eb5da2abae\xmlparser-0.13.6\src\strspan.rs C:\Users\61910\.cargo\registry\src\mirrors.ustc.edu.cn-38d0e5eb5da2abae\xmlparser-0.13.6\src\xmlchar.rs
+
+E:\trae3\a39\target\debug\deps\libxmlparser-efd72e8eb8afe1c3.rlib: C:\Users\61910\.cargo\registry\src\mirrors.ustc.edu.cn-38d0e5eb5da2abae\xmlparser-0.13.6\src\lib.rs C:\Users\61910\.cargo\registry\src\mirrors.ustc.edu.cn-38d0e5eb5da2abae\xmlparser-0.13.6\src\error.rs C:\Users\61910\.cargo\registry\src\mirrors.ustc.edu.cn-38d0e5eb5da2abae\xmlparser-0.13.6\src\stream.rs C:\Users\61910\.cargo\registry\src\mirrors.ustc.edu.cn-38d0e5eb5da2abae\xmlparser-0.13.6\src\strspan.rs C:\Users\61910\.cargo\registry\src\mirrors.ustc.edu.cn-38d0e5eb5da2abae\xmlparser-0.13.6\src\xmlchar.rs
+
+E:\trae3\a39\target\debug\deps\libxmlparser-efd72e8eb8afe1c3.rmeta: C:\Users\61910\.cargo\registry\src\mirrors.ustc.edu.cn-38d0e5eb5da2abae\xmlparser-0.13.6\src\lib.rs C:\Users\61910\.cargo\registry\src\mirrors.ustc.edu.cn-38d0e5eb5da2abae\xmlparser-0.13.6\src\error.rs C:\Users\61910\.cargo\registry\src\mirrors.ustc.edu.cn-38d0e5eb5da2abae\xmlparser-0.13.6\src\stream.rs C:\Users\61910\.cargo\registry\src\mirrors.ustc.edu.cn-38d0e5eb5da2abae\xmlparser-0.13.6\src\strspan.rs C:\Users\61910\.cargo\registry\src\mirrors.ustc.edu.cn-38d0e5eb5da2abae\xmlparser-0.13.6\src\xmlchar.rs
+
+C:\Users\61910\.cargo\registry\src\mirrors.ustc.edu.cn-38d0e5eb5da2abae\xmlparser-0.13.6\src\lib.rs:
+C:\Users\61910\.cargo\registry\src\mirrors.ustc.edu.cn-38d0e5eb5da2abae\xmlparser-0.13.6\src\error.rs:
+C:\Users\61910\.cargo\registry\src\mirrors.ustc.edu.cn-38d0e5eb5da2abae\xmlparser-0.13.6\src\stream.rs:
+C:\Users\61910\.cargo\registry\src\mirrors.ustc.edu.cn-38d0e5eb5da2abae\xmlparser-0.13.6\src\strspan.rs:
+C:\Users\61910\.cargo\registry\src\mirrors.ustc.edu.cn-38d0e5eb5da2abae\xmlparser-0.13.6\src\xmlchar.rs:

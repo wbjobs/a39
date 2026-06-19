@@ -1,0 +1,18 @@
+E:\trae3\a39\target\debug\deps\aws_types-5b80d68041f5a623.d: C:\Users\61910\.cargo\registry\src\mirrors.ustc.edu.cn-38d0e5eb5da2abae\aws-types-1.3.16\src\lib.rs C:\Users\61910\.cargo\registry\src\mirrors.ustc.edu.cn-38d0e5eb5da2abae\aws-types-1.3.16\src\app_name.rs C:\Users\61910\.cargo\registry\src\mirrors.ustc.edu.cn-38d0e5eb5da2abae\aws-types-1.3.16\src\build_metadata.rs C:\Users\61910\.cargo\registry\src\mirrors.ustc.edu.cn-38d0e5eb5da2abae\aws-types-1.3.16\src\endpoint_config.rs C:\Users\61910\.cargo\registry\src\mirrors.ustc.edu.cn-38d0e5eb5da2abae\aws-types-1.3.16\src\origin.rs C:\Users\61910\.cargo\registry\src\mirrors.ustc.edu.cn-38d0e5eb5da2abae\aws-types-1.3.16\src\os_shim_internal.rs C:\Users\61910\.cargo\registry\src\mirrors.ustc.edu.cn-38d0e5eb5da2abae\aws-types-1.3.16\src\region.rs C:\Users\61910\.cargo\registry\src\mirrors.ustc.edu.cn-38d0e5eb5da2abae\aws-types-1.3.16\src\request_id.rs C:\Users\61910\.cargo\registry\src\mirrors.ustc.edu.cn-38d0e5eb5da2abae\aws-types-1.3.16\src\sdk_config.rs C:\Users\61910\.cargo\registry\src\mirrors.ustc.edu.cn-38d0e5eb5da2abae\aws-types-1.3.16\src\service_config.rs E:\trae3\a39\target\debug\build\aws-types-688b01176d4991fb\out/build_env.rs
+
+E:\trae3\a39\target\debug\deps\libaws_types-5b80d68041f5a623.rmeta: C:\Users\61910\.cargo\registry\src\mirrors.ustc.edu.cn-38d0e5eb5da2abae\aws-types-1.3.16\src\lib.rs C:\Users\61910\.cargo\registry\src\mirrors.ustc.edu.cn-38d0e5eb5da2abae\aws-types-1.3.16\src\app_name.rs C:\Users\61910\.cargo\registry\src\mirrors.ustc.edu.cn-38d0e5eb5da2abae\aws-types-1.3.16\src\build_metadata.rs C:\Users\61910\.cargo\registry\src\mirrors.ustc.edu.cn-38d0e5eb5da2abae\aws-types-1.3.16\src\endpoint_config.rs C:\Users\61910\.cargo\registry\src\mirrors.ustc.edu.cn-38d0e5eb5da2abae\aws-types-1.3.16\src\origin.rs C:\Users\61910\.cargo\registry\src\mirrors.ustc.edu.cn-38d0e5eb5da2abae\aws-types-1.3.16\src\os_shim_internal.rs C:\Users\61910\.cargo\registry\src\mirrors.ustc.edu.cn-38d0e5eb5da2abae\aws-types-1.3.16\src\region.rs C:\Users\61910\.cargo\registry\src\mirrors.ustc.edu.cn-38d0e5eb5da2abae\aws-types-1.3.16\src\request_id.rs C:\Users\61910\.cargo\registry\src\mirrors.ustc.edu.cn-38d0e5eb5da2abae\aws-types-1.3.16\src\sdk_config.rs C:\Users\61910\.cargo\registry\src\mirrors.ustc.edu.cn-38d0e5eb5da2abae\aws-types-1.3.16\src\service_config.rs E:\trae3\a39\target\debug\build\aws-types-688b01176d4991fb\out/build_env.rs
+
+C:\Users\61910\.cargo\registry\src\mirrors.ustc.edu.cn-38d0e5eb5da2abae\aws-types-1.3.16\src\lib.rs:
+C:\Users\61910\.cargo\registry\src\mirrors.ustc.edu.cn-38d0e5eb5da2abae\aws-types-1.3.16\src\app_name.rs:
+C:\Users\61910\.cargo\registry\src\mirrors.ustc.edu.cn-38d0e5eb5da2abae\aws-types-1.3.16\src\build_metadata.rs:
+C:\Users\61910\.cargo\registry\src\mirrors.ustc.edu.cn-38d0e5eb5da2abae\aws-types-1.3.16\src\endpoint_config.rs:
+C:\Users\61910\.cargo\registry\src\mirrors.ustc.edu.cn-38d0e5eb5da2abae\aws-types-1.3.16\src\origin.rs:
+C:\Users\61910\.cargo\registry\src\mirrors.ustc.edu.cn-38d0e5eb5da2abae\aws-types-1.3.16\src\os_shim_internal.rs:
+C:\Users\61910\.cargo\registry\src\mirrors.ustc.edu.cn-38d0e5eb5da2abae\aws-types-1.3.16\src\region.rs:
+C:\Users\61910\.cargo\registry\src\mirrors.ustc.edu.cn-38d0e5eb5da2abae\aws-types-1.3.16\src\request_id.rs:
+C:\Users\61910\.cargo\registry\src\mirrors.ustc.edu.cn-38d0e5eb5da2abae\aws-types-1.3.16\src\sdk_config.rs:
+C:\Users\61910\.cargo\registry\src\mirrors.ustc.edu.cn-38d0e5eb5da2abae\aws-types-1.3.16\src\service_config.rs:
+E:\trae3\a39\target\debug\build\aws-types-688b01176d4991fb\out/build_env.rs:
+
+# env-dep:CARGO_PKG_VERSION=1.3.16
+# env-dep:OUT_DIR=E:\\trae3\\a39\\target\\debug\\build\\aws-types-688b01176d4991fb\\out

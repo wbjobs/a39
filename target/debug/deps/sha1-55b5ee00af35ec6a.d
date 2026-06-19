@@ -1,0 +1,11 @@
+E:\trae3\a39\target\debug\deps\sha1-55b5ee00af35ec6a.d: C:\Users\61910\.cargo\registry\src\mirrors.ustc.edu.cn-38d0e5eb5da2abae\sha1-0.11.0\src\lib.rs C:\Users\61910\.cargo\registry\src\mirrors.ustc.edu.cn-38d0e5eb5da2abae\sha1-0.11.0\src\block_api.rs C:\Users\61910\.cargo\registry\src\mirrors.ustc.edu.cn-38d0e5eb5da2abae\sha1-0.11.0\src\compress.rs C:\Users\61910\.cargo\registry\src\mirrors.ustc.edu.cn-38d0e5eb5da2abae\sha1-0.11.0\src\consts.rs C:\Users\61910\.cargo\registry\src\mirrors.ustc.edu.cn-38d0e5eb5da2abae\sha1-0.11.0\src\../README.md C:\Users\61910\.cargo\registry\src\mirrors.ustc.edu.cn-38d0e5eb5da2abae\sha1-0.11.0\src\compress\soft.rs C:\Users\61910\.cargo\registry\src\mirrors.ustc.edu.cn-38d0e5eb5da2abae\sha1-0.11.0\src\compress\x86_sha.rs
+
+E:\trae3\a39\target\debug\deps\libsha1-55b5ee00af35ec6a.rmeta: C:\Users\61910\.cargo\registry\src\mirrors.ustc.edu.cn-38d0e5eb5da2abae\sha1-0.11.0\src\lib.rs C:\Users\61910\.cargo\registry\src\mirrors.ustc.edu.cn-38d0e5eb5da2abae\sha1-0.11.0\src\block_api.rs C:\Users\61910\.cargo\registry\src\mirrors.ustc.edu.cn-38d0e5eb5da2abae\sha1-0.11.0\src\compress.rs C:\Users\61910\.cargo\registry\src\mirrors.ustc.edu.cn-38d0e5eb5da2abae\sha1-0.11.0\src\consts.rs C:\Users\61910\.cargo\registry\src\mirrors.ustc.edu.cn-38d0e5eb5da2abae\sha1-0.11.0\src\../README.md C:\Users\61910\.cargo\registry\src\mirrors.ustc.edu.cn-38d0e5eb5da2abae\sha1-0.11.0\src\compress\soft.rs C:\Users\61910\.cargo\registry\src\mirrors.ustc.edu.cn-38d0e5eb5da2abae\sha1-0.11.0\src\compress\x86_sha.rs
+
+C:\Users\61910\.cargo\registry\src\mirrors.ustc.edu.cn-38d0e5eb5da2abae\sha1-0.11.0\src\lib.rs:
+C:\Users\61910\.cargo\registry\src\mirrors.ustc.edu.cn-38d0e5eb5da2abae\sha1-0.11.0\src\block_api.rs:
+C:\Users\61910\.cargo\registry\src\mirrors.ustc.edu.cn-38d0e5eb5da2abae\sha1-0.11.0\src\compress.rs:
+C:\Users\61910\.cargo\registry\src\mirrors.ustc.edu.cn-38d0e5eb5da2abae\sha1-0.11.0\src\consts.rs:
+C:\Users\61910\.cargo\registry\src\mirrors.ustc.edu.cn-38d0e5eb5da2abae\sha1-0.11.0\src\../README.md:
+C:\Users\61910\.cargo\registry\src\mirrors.ustc.edu.cn-38d0e5eb5da2abae\sha1-0.11.0\src\compress\soft.rs:
+C:\Users\61910\.cargo\registry\src\mirrors.ustc.edu.cn-38d0e5eb5da2abae\sha1-0.11.0\src\compress\x86_sha.rs:
